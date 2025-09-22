@@ -1,0 +1,7 @@
+git commands:
+ 
+1. git init -> to initialize git on the current directory where command ran
+2. git config -global user.email "your email" -> Set up authentication to your email address so that Git verifies you
+2. git add . -> Add all the files to the staging 
+3. git commit -> committ all the files to local repository
+
