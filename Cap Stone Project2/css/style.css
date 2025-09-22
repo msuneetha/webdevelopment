@@ -1,0 +1,94 @@
+body{
+    text-align: center;
+    margin: 0;
+    font-family: "Merriweather", serif;;
+}
+div{
+        display:block;
+        unicode-bidi: isolate;  
+}
+.top-container {
+    background-color: #e4f9f5;
+    padding-top:100px;
+    position: relative; 
+}
+img {
+    overflow: clip;
+    overflow-clip-margin: content-box;
+}
+.title-text{
+    color: #66bfbf;
+}
+h1{
+    font-family: "Sacramento", cursive;
+    font-weight: bold;
+}
+h2, h3 {
+    color: #66bfbf;
+    font-family: Montserrat", sans-serif";
+    margin: 30px;
+}
+hr {
+    border:dotted;
+    border-top:none;
+    color: #eaf6f6 6px;
+    width: 4%;
+    margin: 100px auto;
+}
+.pro {
+    text-decoration-line: underline;
+}
+.top-cloud {
+    position: absolute;
+    left: 50rem;
+    height:2rem;
+    top: 2rem;
+}
+.bottom-cloud {
+    position: absolute;
+    left: 15rem;
+    height:2rem;
+}
+.mountain {
+    left: 4rem;
+    top:10rem;
+   
+}
+.dogimage {
+    margin-top: 50px;
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+}
+p {
+color: #40514e;
+}
+.aboutme {
+    
+    width: 30%;
+   line-clamp: 3;
+   margin: auto;
+}
+.skills {
+    margin: 6rem;
+}
+.skill-section { 
+    display: grid;
+    grid-template-columns: 0.5fr 2fr;   
+    width:50%;
+    margin: 100px auto 0 auto;
+}
+.cat-image {
+    height: 150px;
+    width: 150px;
+    float: left;
+}
+.contact-section{
+    width:40%;
+    margin:auto;
+}
+.btn {
+    background-color: #11cdd4;
+    border-radius: 8%;
+    color:#ffffff;
+}

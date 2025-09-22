@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale= 1.0">
+    <title> Flex Layout</title>
+    <style>
+        .container {
+            border: 5px solid gold;            
+            display:flex;                        
+            align-items:start;
+            justify-content:flex-start;
+            flex-direction: row;
+        
+            /* align-content will work only with wrap */
+            height: 70vh;
+        }
+        .container > div {
+            flex-basis: 5rem;            
+        }
+        .red{
+            background-color: red;
+            
+        }
+        .green {
+            background-color: green;
+            align-self: start;
+        }
+        .blue {
+            background-color: blue;
+            order: 2;
+        }
+        .orange {
+            background-color: orange;
+        }
+        .purple {
+            background-color: purple;
+        }
+        .violet {
+            background-color: violet;
+        }
+        .pink {
+            background-color: pink;
+        }
+        .maroon {
+            background-color: maroon;
+        }
+        .brown {
+            background-color: brown;
+        }
+        .indigo {
+            background-color: indigo;
+        }
+
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="red">Red</div>
+    <div class="green">Green</div>
+    <div class="blue">Blue</div>
+    <div class="orange">Orange</div>
+    <div class="purple">purple</div>
+    <div class="violet">violet</div>
+    <div class="pink">pink</div>
+    <div class="maroon">Maroon</div>
+    <div class="brown">Brown</div>
+    <div class="indigo">Indigo</div>
+</div>
+</body>
+</html>
